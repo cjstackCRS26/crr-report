@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>College Recruiting Readiness &mdash; The Missing Pathway in College &amp; Career Readiness</title>
+<meta name="description" content="College Recruiting Readiness: the missing pathway in College & Career Readiness. A foundational report from the College Recruiting Standard on teaching student-athletes to navigate college recruiting as an educational outcome.">
+<meta name="author" content="College Recruiting Standard">
+<meta property="og:type" content="article">
+<meta property="og:title" content="College Recruiting Readiness">
+<meta property="og:description" content="College Recruiting Readiness: the missing pathway in College & Career Readiness. A foundational report from the College Recruiting Standard on teaching student-athletes to navigate college recruiting as an educational outcome.">
+<meta property="og:image" content="img/cover-art.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230F1E33'/><text x='16' y='23' font-family='Georgia,serif' font-size='19' font-weight='bold' fill='%23C8963E' text-anchor='middle'>C</text></svg>">
+<style>
+:root{
+  --navy:#0F1E33; --navy-2:#16304F; --navy-3:#24466E;
+  --gold:#C8963E; --gold-dk:#8A6024; --gold-lt:#E0B563; --gold-pale:#F3E6CE;
+  --cream:#F7F4ED; --line:#DCD8CC; --ink:#1A1A1A; --body:#2C333B; --grey:#5B6470;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --wrap:1120px; --nav-h:58px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--body);font-family:var(--sans);
+  font-size:clamp(16px,1.02vw + 13px,18px);line-height:1.62;}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--navy-3)}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--navy);margin:0;font-weight:700;line-height:1.16;
+  overflow-wrap:break-word}
+p{margin:0 0 1em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(18px,4vw,34px)}
+.eyebrow{font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:var(--gold-dk)}
+.rule{height:4px;width:84px;background:var(--gold);margin:22px 0;border:0}
+
+/* ---------- nav ---------- */
+header.nav{position:sticky;top:0;z-index:60;background:rgba(15,30,51,.97);
+  backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid rgba(255,255,255,.1)}
+.navin{max-width:var(--wrap);margin:0 auto;padding:0 clamp(18px,4vw,34px);height:var(--nav-h);
+  display:flex;align-items:center;gap:18px}
+.brand{font-family:var(--serif);color:#fff;font-weight:700;font-size:.95rem;letter-spacing:.02em;
+  text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:9px}
+.brand img{width:24px;height:auto;flex:none}
+.brand .bt{color:#fff}
+.brand .bt span{color:var(--gold-lt)}
+.navlinks{margin-left:auto;display:flex;gap:20px;align-items:center}
+.navlinks a{color:#C9D6E4;text-decoration:none;font-size:.82rem;letter-spacing:.03em;white-space:nowrap}
+.navlinks a:hover,.navlinks a.on{color:#fff}
+.btn{display:inline-block;background:var(--gold);color:#17243A !important;text-decoration:none;
+  font-weight:700;font-size:.82rem;padding:9px 16px;border-radius:3px;white-space:nowrap}
+.btn:hover{background:var(--gold-lt)}
+.btn-ghost{background:transparent;color:#fff !important;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.navtoggle{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.4);
+  color:#fff;border-radius:3px;padding:7px 11px;font-size:.8rem;cursor:pointer}
+@media(max-width:900px){
+  .navlinks{position:fixed;inset:var(--nav-h) 0 auto 0;background:var(--navy);flex-direction:column;
+    align-items:flex-start;gap:0;padding:8px 0 16px;display:none;border-bottom:1px solid rgba(255,255,255,.12)}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:11px clamp(18px,4vw,34px);width:100%;font-size:.95rem}
+  .navlinks .btn{margin:10px clamp(18px,4vw,34px);width:auto}
+  .navtoggle{display:block}
+}
+
+/* ---------- hero ---------- */
+.hero{background:var(--navy);color:#fff;padding:clamp(48px,7vw,86px) 0 clamp(40px,6vw,70px);
+  background-image:radial-gradient(ellipse at 78% 12%,rgba(200,150,62,.17),transparent 58%)}
+.hero .kick{color:var(--gold-lt);font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.hero h1{color:#fff;font-size:clamp(2.5rem,6.4vw,4.6rem);line-height:1.02;margin:18px 0 0;letter-spacing:-.015em}
+.hero .sub{color:var(--gold-lt);font-family:var(--serif);font-size:clamp(1.15rem,2.3vw,1.72rem);
+  line-height:1.3;margin-top:16px;max-width:22ch}
+.hero .dek{color:#C9D6E4;max-width:62ch;margin-top:26px;font-size:1.02rem}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .meta{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.17);
+  color:#92A4B8;font-size:.82rem}
+.heroin{position:relative}
+.shield{display:none}
+@media(min-width:1000px){
+  .shield{display:block;position:absolute;right:0;top:50%;transform:translateY(-50%);
+    width:min(290px,26vw);opacity:.92;filter:drop-shadow(0 10px 28px rgba(0,0,0,.35))}
+  .hero .dek,.hero h1,.hero .sub{max-width:min(62ch,calc(100% - 330px))}
+  .hero h1{max-width:none}
+}
+
+/* ---------- quote ---------- */
+.quote{background:var(--cream);padding:clamp(34px,5vw,58px) 0;border-bottom:1px solid var(--line)}
+.quote blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.12rem,2.1vw,1.5rem);
+  line-height:1.45;color:var(--navy);max-width:40ch}
+.quote cite{display:block;margin-top:18px;font-style:normal;font-size:.86rem;color:var(--grey);letter-spacing:.02em}
+
+/* ---------- sections ---------- */
+section{padding:clamp(44px,6vw,78px) 0;border-bottom:1px solid var(--line)}
+section:target,section{scroll-margin-top:calc(var(--nav-h) + 8px)}
+.partbar{background:var(--navy);color:#fff;padding:clamp(30px,4.5vw,52px) 0;border:0}
+.partbar h2{color:#fff;font-size:clamp(1.9rem,4.4vw,3rem);margin-top:10px}
+.partbar .eyebrow{color:var(--gold-lt)}
+.partbar p{color:#B9C8D8;max-width:66ch;margin:16px 0 0}
+section h2{font-size:clamp(1.65rem,3.4vw,2.5rem);letter-spacing:-.01em}
+section h3{font-size:clamp(1.1rem,1.9vw,1.3rem);margin:0 0 8px}
+.lead{font-size:clamp(1.02rem,1.5vw,1.17rem);color:var(--body);max-width:70ch;margin-top:18px}
+.cols{column-count:2;column-gap:40px;margin-top:22px}
+.cols p{break-inside:avoid}
+@media(max-width:760px){.cols{column-count:1}}
+
+/* ---------- grids ---------- */
+.grid{display:grid;gap:22px;margin-top:30px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(248px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(192px,1fr))}
+.stat .n{font-family:var(--serif);font-size:clamp(2.1rem,4.4vw,3rem);color:var(--gold-dk);
+  font-weight:700;line-height:1}
+.stat .n.navy{color:var(--navy)}
+.stat .l{margin-top:10px;padding-top:10px;border-top:2px solid var(--line);font-size:.87rem;color:var(--grey)}
+.card{border:1px solid var(--line);border-radius:3px;padding:20px 22px;background:#fff}
+.card.cream{background:var(--cream);border-color:#E7E1D4}
+.card .num{width:30px;height:30px;border-radius:50%;border:1.6px solid var(--gold);color:var(--gold-dk);
+  font-family:var(--serif);font-weight:700;display:flex;align-items:center;justify-content:center;
+  margin-bottom:12px;font-size:.95rem}
+.card p{font-size:.92rem;margin:0}
+.card h3{font-size:1.02rem}
+.card ul{margin:10px 0 0;padding-left:18px;font-size:.9rem}
+.card li{margin-bottom:6px}
+.topbar{border-top:4px solid var(--navy);padding-top:14px}
+.topbar.g{border-top-color:var(--gold)}
+.topbar.s{border-top-color:#A7A9AC}
+
+/* ---------- callout ---------- */
+.box{background:var(--cream);border-left:5px solid var(--gold);padding:20px 24px;margin-top:30px}
+.box h3{font-size:1.05rem;margin-bottom:8px}
+.box p:last-child{margin-bottom:0}
+.pull{border-left:4px solid var(--gold);padding-left:20px;margin:30px 0;
+  font-family:var(--serif);font-size:clamp(1.1rem,2vw,1.4rem);line-height:1.4;color:var(--navy)}
+
+/* ---------- figures ---------- */
+figure{margin:34px 0 0;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:#fff}
+figure img{width:100%;display:block}
+figure a{display:block}
+.figscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.fighint{display:none}
+@media(max-width:780px){
+  .figscroll img{width:740px;max-width:none}
+  .fighint{display:block;margin-top:6px;color:var(--gold-dk);font-weight:600}
+}
+figcaption{font-size:.82rem;color:var(--grey);padding:12px 18px;border-top:1px solid var(--line);
+  background:var(--cream)}
+figcaption b{color:var(--navy)}
+
+/* ---------- tables ---------- */
+.tablewrap{margin-top:28px;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.88rem}
+th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font-weight:700;
+  font-size:.78rem;letter-spacing:.05em;text-transform:uppercase}
+td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:var(--cream)}
+td b{color:var(--navy)}
+.scrollhint{font-size:.78rem;color:var(--grey);margin-top:8px}
+@media(min-width:860px){.scrollhint{display:none}}
+
+/* ---------- level grid ---------- */
+.levels{display:grid;gap:20px;margin-top:30px;grid-template-columns:repeat(auto-fit,minmax(246px,1fr))}
+.lvl{border-top:3px solid var(--navy);padding-top:13px}
+.lvl.pursuit{border-top-color:var(--gold)}
+.lvl .cap{font-size:.7rem;letter-spacing:.14em;font-weight:700;color:var(--gold-dk)}
+.lvl h3{font-family:var(--serif);font-size:1.22rem;margin:4px 0 2px}
+.lvl .gr{font-size:.78rem;color:var(--grey);margin-bottom:10px}
+.lvl ol{margin:0;padding-left:20px;font-size:.88rem;line-height:1.5}
+.lvl li{margin-bottom:9px}
+.lvl li b{color:var(--navy)}
+
+/* ---------- standards ---------- */
+.std{border:1px solid var(--line);border-radius:3px;padding:20px 22px}
+.std .hd{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--gold);
+  padding-bottom:9px;margin-bottom:12px}
+.std .no{font-family:var(--serif);font-size:1.75rem;color:var(--gold-dk);font-weight:700;line-height:1}
+.std h3{font-size:1.05rem;margin:0}
+.std .stmt{font-size:.9rem;margin-bottom:8px}
+.std .al{font-size:.76rem;color:var(--grey);font-style:italic;margin-bottom:10px}
+.std ul{margin:0;padding-left:17px;font-size:.84rem;line-height:1.45}
+.std li{margin-bottom:5px}
+
+/* ---------- imagine ---------- */
+.imagine li{margin-bottom:14px;font-size:1.02rem}
+.imagine b{color:var(--navy)}
+
+/* ---------- footer ---------- */
+footer{background:var(--navy);color:#B9C8D8;padding:clamp(40px,5vw,64px) 0 36px}
+footer h3{color:#fff;font-size:1.1rem;margin-bottom:12px}
+footer a{color:var(--gold-lt)}
+footer .cite{font-size:.84rem;line-height:1.5;margin-bottom:10px;padding-left:12px;
+  border-left:2px solid rgba(255,255,255,.2)}
+footer .cite b{color:#fff}
+footer .citehead{font-size:.72rem;font-weight:700;color:var(--gold-lt);letter-spacing:.12em;
+  text-transform:uppercase;margin:26px 0 12px}
+footer .end{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.17);
+  font-size:.82rem;color:#8EA0B4;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:8px;top:8px;background:#fff;color:var(--navy);padding:8px 14px;z-index:99}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#case">Skip to content</a>
+<header class="nav"><div class="navin">
+  <a class="brand" href="#top"><img src="img/cover-art.png" alt=""><span class="bt">College Recruiting <span>Standard</span></span></a>
+  <button class="navtoggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+  <nav class="navlinks" id="navlinks">
+    <a href="#case">The Case</a>
+    <a href="#policy">Policy</a>
+    <a href="#framework">Framework</a>
+    <a href="#implementation">Implementation</a>
+    <a href="#measurement">Measurement</a>
+    <a href="#horizon">Horizon</a>
+    <a class="btn" href="CRS_02_CRR_Report.pdf">PDF</a>
+  </nav>
+</div></header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="wrap heroin">
+    <img class="shield" src="img/cover-art.png" alt="" aria-hidden="true">
+    <div class="kick">College Recruiting Standard &middot; 2026 Edition</div>
+    <h1>College<br>Recruiting<br>Readiness</h1>
+    <div class="sub">The Missing Pathway in College &amp; Career Readiness</div>
+    <p class="dek">More than eight million students play high school sports. For a large share of
+      them, the road to college runs through a process their school has never taught them to
+      navigate. This report defines that process as an educational outcome, and provides the
+      framework for delivering it.</p>
+    <div class="cta">
+      <a class="btn" href="CRS_02_CRR_Report.pdf">Download the report (PDF)</a>
+      <a class="btn btn-ghost" href="#case">Start reading</a>
+    </div>
+    <div class="meta">A foundational report on integrating recruiting education into America&rsquo;s
+      College &amp; Career Readiness systems &middot; Published by the College Recruiting Standard</div>
+  </div>
+</section>
+
+<div class="quote"><div class="wrap">
+  <blockquote>&ldquo;There is no greater real-world application of a six-year college and career
+  readiness plan than the journey of a college-bound student-athlete. It brings academic
+  preparation, career exploration, personal development, and informed decision-making together in
+  pursuit of a future beyond high school.&rdquo;</blockquote>
+  <cite>&mdash; Christopher J. Stack &middot; Founder, College Recruiting Standard</cite>
+</div></div>
+
+<section class="partbar" id="case"><div class="wrap"><div class="eyebrow">The Case</div><h2>The readiness gap hiding in plain sight</h2><p>Every district in America prepares students for college admissions, career planning, financial aid, and military service. Almost none prepare student-athletes for the process that will actually determine where &mdash; and whether &mdash; they compete in college. The knowledge exists. It is simply not taught, so families plan around a version of the process that does not exist.</p></div></section>
+<section id="forces"><div class="wrap">
+  <div class="eyebrow">Key findings</div>
+  <div class="grid g4">
+    <div class="stat"><div class="n">8,266,244</div><div class="l">students played high school sports
+      in 2024&ndash;25, an all-time record and an increase of more than 645,000 in three years</div></div>
+    <div class="stat"><div class="n">8.5%</div><div class="l">compete somewhere in college and about
+      2.5% reach NCAA Division I &mdash; the rate ranges from 3.6% to 14.7% by sport</div></div>
+    <div class="stat"><div class="n">~2%</div><div class="l">receive athletics scholarships, and most
+      who receive athletics aid receive a partial award</div></div>
+    <div class="stat"><div class="n">400+</div><div class="l">Division III institutions sponsor
+      athletics and award no athletics scholarships at all</div></div>
+  </div>
+
+  <hr class="rule">
+  <h2>Three forces reshaping the student-athlete pathway</h2>
+  <p class="lead">College &amp; Career Readiness expanded historically by absorbing consequential
+    postsecondary processes that families could not navigate alone. Recruiting is the next such
+    process &mdash; and the forces below are what make it urgent now.</p>
+
+  <div class="grid g3">
+    <div class="card topbar"><h3>Scale</h3><p>High school athletics participation has reached an
+      all-time high, rising for three consecutive years. In many communities, roughly half the student
+      body plays a sport. College recruiting is therefore not a niche concern affecting a few elite
+      prospects; it is a postsecondary pathway question facing millions of families.</p></div>
+    <div class="card topbar g"><h3>Complexity</h3><p>Recruiting runs on a different clock than
+      traditional admissions. Timelines begin earlier, vary by sport and division, and are governed by
+      contact rules families rarely encounter until they have already missed key windows. A student can
+      be fully on track to graduate and simultaneously ineligible to compete &mdash; a discrepancy
+      discoverable in Grade 9 and usually discovered in Grade 12.</p></div>
+    <div class="card topbar s"><h3>Inequity</h3><p>Recruiting knowledge today is distributed through
+      informal and largely private channels: paid consultants, elite club programs, family members who
+      played college sports, and social networks in athletically sophisticated communities. Each channel
+      correlates with income, parental education, and geography. The predictable result is a two-tier
+      system in which the students with the most to gain from recruiting knowledge are the least likely
+      to receive it.</p></div>
+  </div>
+
+  <div class="pull">None of this information is secret. It is simply not taught. That distinction
+    matters, because it defines the solution: not an athletic intervention, not a commercial service,
+    but an educational one &mdash; delivered by the institution that already reaches every
+    student-athlete for four consecutive years.</div>
+</div></section>
+
+<section id="reality"><div class="wrap">
+  <div class="eyebrow">Data panel 1</div>
+  <h2>The college recruiting reality</h2>
+  <p class="lead">Families dramatically <b>overestimate</b> the likelihood of a full Division I
+    scholarship &mdash; and dramatically <b>underestimate</b> the breadth of opportunity at Division II,
+    Division III, NAIA, and junior college. Both errors stem from the absence of structured education.</p>
+<figure><div class="figscroll"><a href="img/recruiting-reality.svg" target="_blank" rel="noopener" aria-label="Open full size: Infographic showing high school participation narrowing to college and Division I athletes"><img src="img/recruiting-reality.svg" alt="Infographic showing high school participation narrowing to college and Division I athletes" loading="lazy"></a></div><figcaption><b>The college recruiting reality.</b> Sources and caveats appear in the notes at the foot of this page.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="box"><h3>Two errors, one root cause</h3>
+    <p>The traditional recruiting conversation asks, &ldquo;Can I play college sports?&rdquo; College
+    Recruiting Readiness asks, &ldquo;What postsecondary opportunity is right for me, and what do I need
+    to do to become ready for it?&rdquo; The first question has one answer for most students. The second
+    has an answer for every student.</p>
+    <p><b>Athletic opportunity is not the same thing as athletic scholarship.</b> Teaching that single
+    distinction is among the highest-value acts of recruiting education a school can perform.</p>
+  </div>
+</div></section>
+
+<section id="compete"><div class="wrap">
+  <div class="eyebrow">Data panel 2</div>
+  <h2>Where the 700,000 compete</h2>
+  <p class="lead">Intercollegiate athletics is four governing associations, not one &mdash; and most
+    families can name only the largest. Each recruits, and each has its own rules, timeline and
+    eligibility process.</p>
+<figure><div class="figscroll"><a href="img/where-700000-compete.svg" target="_blank" rel="noopener" aria-label="Open full size: Breakdown of college student-athletes across the NCAA, NAIA, NJCAA and USCAA"><img src="img/where-700000-compete.svg" alt="Breakdown of college student-athletes across the NCAA, NAIA, NJCAA and USCAA" loading="lazy"></a></div><figcaption><b>Where the 700,000 compete.</b> Dual affiliation means association totals cannot simply be summed without overlap.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="grid g3">
+    <div class="card"><h3>The NAIA is not a smaller NCAA</h3><p>It runs its own eligibility center and
+      recruiting rules, awards athletics scholarships, and still uses standardized test scores in initial
+      eligibility &mdash; where the NCAA no longer does. A family that learns one rulebook has not
+      learned the other.</p></div>
+    <div class="card"><h3>Junior college is a pathway, not a fallback</h3><p>More than 500 NJCAA
+      institutions combine lower cost, earlier playing time, and a second window for four-year
+      recruitment. Thousands of students transfer up every year.</p></div>
+    <div class="card cream"><h3>Why this page exists</h3><p>A student measuring themselves only against
+      NCAA Division I is comparing themselves to about 29 percent of everyone who competes in college
+      &mdash; and to about 2.5 percent of everyone who plays high school sports.</p></div>
+  </div>
+</div></section>
+
+<section id="ideas"><div class="wrap">
+  <div class="eyebrow">First principles</div>
+  <h2>Nine ideas that define College Recruiting Readiness</h2>
+  <p class="lead">Together, these principles distinguish a readiness framework from a recruiting
+    service &mdash; and explain why this work belongs to schools.</p>
+  <div class="grid g3">
+<div class="card"><div class="num">1</div><h3>Recruiting readiness is an educational outcome</h3><p>The competencies recruiting demands &mdash; research, self-assessment, communication, planning, decision-making, resilience &mdash; are the same competencies College &amp; Career Readiness already claims to develop.</p></div><div class="card"><div class="num">2</div><h3>The knowledge gap is an equity gap</h3><p>Access to recruiting knowledge correlates with income, parental education, and community athletic infrastructure. Schools are the only institutions positioned to democratize it at scale.</p></div><div class="card"><div class="num">3</div><h3>Schools don&rsquo;t need new capacity &mdash; they need a framework</h3><p>Counseling departments, athletic programs, advisory periods, and family engagement structures already exist. What is missing is a common language and a defined progression.</p></div><div class="card"><div class="num">4</div><h3>CRR sits inside CCR, not beside it</h3><p>It is a pathway-specific application of universal readiness competencies &mdash; not a parallel initiative competing for time, budget, or attention.</p></div><div class="card"><div class="num">5</div><h3>Readiness is developmental, not episodic</h3><p>Recruiting readiness cannot be produced by a single junior-year meeting. It is built progressively across four years, from orientation to judgment.</p></div><div class="card"><div class="num">6</div><h3>Education before promotion</h3><p>The framework teaches students to navigate recruiting. It does not promote athletes to colleges, rank prospects, or promise outcomes &mdash; a boundary that protects institutional credibility.</p></div><div class="card"><div class="num">7</div><h3>Every athlete, every level</h3><p>Programming serves the future Division III student-athlete and the walk-on candidate with the same seriousness as the scholarship prospect. Most collegiate opportunity lives outside Division I.</p></div><div class="card"><div class="num">8</div><h3>Systems outperform heroics</h3><p>Individual counselors and coaches who figure it out help some students. Documented systems help all students, every year, regardless of staff turnover.</p></div><div class="card"><div class="num">9</div><h3>What gets measured gets improved</h3><p>Recruiting readiness must be defined, assessed, and reported with the same discipline schools apply to literacy rates or FAFSA completion.</p></div>
+  </div>
+
+  <div class="box"><h3>The hierarchy, stated precisely</h3>
+    <p><b>College Recruiting Readiness (CRR)</b> is the educational outcome.<br>
+       <b>The SMART Recruit Framework</b> is the implementation model.<br>
+       <b>The Seven Levels, Thirteen Steps and Three Habits</b> are the learning progression.<br>
+       <b>Lessons, Action Cards, Tool Kits, Digital Tools, the CRR Dashboard, and Scorecards</b>
+       are the instructional resources.<br>
+       <b>The Recruit Ready School Model</b> is the institutional standard.</p>
+    <p>Together these constitute a comprehensive educational framework that schools adopt, implement,
+    measure, and continuously improve &mdash; not a collection of products.</p>
+  </div>
+
+  <h3 style="margin-top:36px">Definition</h3>
+  <p class="lead"><b>College Recruiting Readiness</b> is the state in which a student-athlete possesses
+    the knowledge, skills, and dispositions required to navigate the college recruiting process with
+    clarity, confidence, and integrity &mdash; including understanding collegiate opportunity across all
+    levels, maintaining academic eligibility, honestly assessing fit, communicating professionally with
+    college programs, evaluating offers and financial implications, and making a values-based
+    postsecondary decision &mdash; supported by an informed family and a prepared school.</p>
+  <p class="lead">CRR is <b>outcome-agnostic</b> with respect to athletic result. A student who
+    concludes, through informed exploration, that collegiate athletics is not the right pathway is a
+    successful outcome of the framework &mdash; not a failure of it.</p>
+</div></section>
+
+<section class="partbar" id="policy"><div class="wrap"><div class="eyebrow">The Policy Case</div><h2>This requires no new definitional authority</h2><p>College &amp; Career Readiness is codified &mdash; in federal statute, state law, scholarly frameworks, and professional standards. College Recruiting Readiness fits inside the architecture those authorities already established.</p></div></section>
+<section id="authority"><div class="wrap">
+  <div class="grid g2">
+    <div class="card"><h3>Federal statute &mdash; ESSA</h3><p>ESSA organizes federal support around a
+      &ldquo;well-rounded education,&rdquo; defined flexibly: a list of named subjects closing with
+      <b>&ldquo;any other subject, as determined by the State.&rdquo;</b> States may embed CCR measures
+      within accountability systems. CRR requires no statutory change to fit within this flexibility.</p></div>
+    <div class="card"><h3>Federal statute &mdash; Perkins V</h3><p>Perkins V (2018) defines CTE as
+      educational activities equipping students with the knowledge and skills to prepare for careers, and
+      requires <b>career development experiences</b> and aligned programs of study. Recruiting education
+      is career development for the athletic pathway.</p></div>
+    <div class="card"><h3>State standards &mdash; Maryland as exemplar</h3><p>The Blueprint for
+      Maryland&rsquo;s Future sets a goal that all students be college and career ready <b>by the end of
+      Grade 10</b>. Statute directs adoption of a CCR standard enabling success in entry-level
+      credit-bearing courses or postsecondary training; students who meet it proceed into differentiated
+      <b>post-CCR pathways</b>. Maryland also requires each student to develop an individual academic and
+      career plan before Grade 9 and update it annually &mdash; the <b>Six-Year Plan</b>.</p></div>
+    <div class="card"><h3>Scholarly definition &mdash; Conley&rsquo;s Four Keys</h3><p>The most widely
+      cited scholarly definition holds that readiness consists of four keys, the fourth being <b>Key
+      Transition Knowledge and Skills</b>: postsecondary program selection, admissions and financial aid
+      requirements, career pathways, affording college, postsecondary culture, and student agency. This is
+      the scholarly home of CRR &mdash; recruiting knowledge <i>is</i> transition knowledge for the
+      athletic pathway.</p></div>
+    <div class="card"><h3>Professional standards &mdash; ASCA</h3><p>ASCA&rsquo;s Student Standards:
+      Mindsets &amp; Behaviors define what students need for academic success, college and career
+      readiness, and social/emotional development &mdash; <b>36 standards spanning six mindsets and thirty
+      behaviors</b>. Those behaviors include goal-setting, informed decision-making, perseverance, and
+      self-advocacy. Every one is exercised, at high stakes, in a well-taught recruiting process.</p></div>
+    <div class="card cream"><h3>The ask</h3><p>CRR does not ask schools to adopt a new definition of
+      readiness. It asks schools to apply the definitions they already operate under &mdash; <b>to a
+      population and pathway those definitions already cover in principle, and omit in practice.</b></p></div>
+  </div>
+<div class="tablewrap"><table style="min-width:760px"><thead><tr><th>Authority</th><th>Official framing (paraphrased)</th><th>Where CRR connects</th></tr></thead><tbody><tr><td><b>ESSA</b> (federal)</td><td>Well-rounded education defined flexibly, including state-determined subjects; CCR measures permitted in accountability systems</td><td>CRR as locally adopted readiness content within existing flexibility</td></tr><tr><td><b>Perkins V</b> (federal)</td><td>CTE provides knowledge and skills to prepare for careers; requires career development experiences and programs of study</td><td>Recruiting education as career development for the athletic pathway</td></tr><tr><td><b>State CCR standards</b></td><td>A readiness benchmark set before the final year, plus a required individual academic and career plan &mdash; Maryland&rsquo;s Six-Year Plan, or an ILP, ICAP or IGP elsewhere &mdash; begun in middle school and reviewed annually</td><td>CRR as pathway navigation alongside the standard, delivered through the plan students already maintain</td></tr><tr><td><b>Conley Four Keys</b></td><td>Readiness includes Key Transition Knowledge and Skills: program selection, aid, culture, agency</td><td>Recruiting knowledge as transition knowledge for the athletic pathway</td></tr><tr><td><b>ASCA Student Standards</b></td><td>Mindsets and behaviors for academic success and college/career readiness across three domains</td><td>Student SMART and the Thirteen Steps and Three Habits as applied ASCA mindsets and behaviors</td></tr></tbody></table></div><div class="scrollhint">Scroll the table sideways to see every column.</div>
+</div></section>
+
+<section id="fits"><div class="wrap">
+  <div class="eyebrow">Exhibit 1</div>
+  <h2>Where College Recruiting Readiness fits</h2>
+  <p class="lead">CRR is not new content added to College &amp; Career Readiness. It is the same
+    readiness competencies applied to a specific pathway.</p>
+<figure><div class="figscroll"><a href="img/where-crr-fits.svg" target="_blank" rel="noopener" aria-label="Open full size: Diagram placing College Recruiting Readiness inside College and Career Readiness"><img src="img/where-crr-fits.svg" alt="Diagram placing College Recruiting Readiness inside College and Career Readiness" loading="lazy"></a></div><figcaption><b>Where College Recruiting Readiness fits.</b> A pathway-specific application of universal readiness competencies.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+</div></section>
+
+<section id="competencies"><div class="wrap">
+  <div class="eyebrow">One foundation, many applications</div>
+  <h2>The same competencies, applied to a different pathway</h2>
+  <p class="lead">College &amp; Career Readiness develops a universal capacity. Those competencies are
+    pathway-neutral by design &mdash; which is precisely why they can be applied to any pathway a student
+    actually pursues. Read across, this table is the argument of this report on a single page.</p>
+<div class="tablewrap"><table style="min-width:720px"><thead><tr><th>Core readiness competency (CCR)</th><th>Applied to the college-athlete pathway (CRR)</th><th>CRR standard</th></tr></thead><tbody><tr><td><b>Know Self</b><br>interests, strengths, values, purpose</td><td><b>Know Yourself as an Athlete</b> &mdash; honest assessment of ability, character, and purpose for competing</td><td>1</td></tr><tr><td><b>Know the Landscape</b><br>postsecondary options and how they differ</td><td><b>Know College Athletics</b> &mdash; divisions, associations, roster realities, rules, and timelines</td><td>2</td></tr><tr><td><b>Explore Pathways</b><br>investigate options against fit</td><td><b>Explore Athletic Pathways</b> &mdash; where one&rsquo;s level, academics, and goals realistically align</td><td>2, 4</td></tr><tr><td><b>Make Decisions</b><br>informed, values-based choices</td><td><b>Evaluate College Fit</b> &mdash; academic, personal &amp; social, athletic and financial fit, weighed in that order</td><td>4, 6</td></tr><tr><td><b>Build a Plan</b><br>sequence actions toward a goal</td><td><b>Build a Recruiting Plan</b> &mdash; a multi-year plan with academic eligibility as its foundation</td><td>3, 4</td></tr><tr><td><b>Navigate Systems</b><br>admissions, aid, requirements, deadlines</td><td><b>Navigate Recruiting</b> &mdash; eligibility registration, contact periods, exposure, and offer structures</td><td>3, 5</td></tr><tr><td><b>Communicate &amp; Advocate</b><br>professional self-presentation</td><td><b>Engage Coaches</b> &mdash; accurate profiles, professional outreach, and prepared campus visits</td><td>5</td></tr><tr><td><b>Transition &amp; Adapt</b><br>prepare for what comes next</td><td><b>Commit &amp; Transition</b> &mdash; decide, enroll, comply, and prepare for collegiate life</td><td>6</td></tr></tbody></table></div><div class="scrollhint">Scroll the table sideways to see every column.</div>
+  <div class="grid g2">
+    <div class="card"><h3>CRR requires no new theory of readiness</h3><p>It inherits one. Schools
+      adopting the framework are not being asked to believe something new about what students need; they
+      are being asked to deliver what they already believe to a population and pathway they have not yet
+      reached.</p></div>
+    <div class="card"><h3>The competencies transfer in both directions</h3><p>A student who researches
+      programs, writes to coaches, weighs financial offers, and makes a values-based commitment has
+      practiced the full readiness competency set under authentic, high-stakes conditions. The student
+      who ultimately does not compete in college keeps every one of those capacities.</p></div>
+  </div>
+
+  <div class="pull">A pathway that thousands of students in a state actively pursue, and that no
+    readiness structure addresses, is a gap in the architecture rather than a matter outside it.</div>
+</div></section>
+
+<section class="partbar" id="framework"><div class="wrap"><div class="eyebrow">The Framework</div><h2>One model. Five pillars. Thirteen steps.</h2><p>The framework pairs an institutional system with a student system, delivers them through five implementation pillars, and sequences the student experience across four years &mdash; so that readiness is produced by design rather than by luck.</p></div></section>
+<section id="smart"><div class="wrap">
+  <div class="eyebrow">Exhibit 2</div>
+  <h2>The SMART Recruit Framework</h2>
+  <p class="lead">School conditions produce student outcomes. Where student outcomes lag, diagnose the
+    corresponding institutional condition first.</p>
+<figure><div class="figscroll"><a href="img/smart-framework.svg" target="_blank" rel="noopener" aria-label="Open full size: Paired table of School SMART institutional conditions and Student SMART outcomes"><img src="img/smart-framework.svg" alt="Paired table of School SMART institutional conditions and Student SMART outcomes" loading="lazy"></a></div><figcaption><b>The SMART Recruit Framework.</b> School SMART defines the institutional conditions; Student SMART defines what the student becomes.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="grid g3">
+    <div class="card"><h3>Why the pairing matters</h3><p>Educational initiatives commonly fail in one of
+      two ways: they define student outcomes without building institutional capacity to produce them, or
+      they build programs without defining what students should become.</p></div>
+    <div class="card"><h3>State the causal claim carefully</h3><p>School SMART does not guarantee Student
+      SMART for any individual, but its absence reliably prevents Student SMART at scale.</p></div>
+    <div class="card"><h3>What skipping the left column costs</h3><p>Institutions that simply exhort
+      students toward the right column reproduce the status quo &mdash; in which the students who become
+      strategic, authentic, and targeted are the students whose families supplied those conditions
+      privately.</p></div>
+  </div>
+</div></section>
+
+<section id="pillars"><div class="wrap">
+  <div class="eyebrow">Exhibit 3</div>
+  <h2>The Five Implementation Pillars</h2>
+  <p class="lead">The pillars are interdependent by design: student learning falters without parent
+    capacity; parent capacity falters without coach credibility; all three falter without systems and
+    leadership.</p>
+<figure><div class="figscroll"><a href="img/five-pillars.svg" target="_blank" rel="noopener" aria-label="Open full size: The five implementation pillars: student education, parent engagement, coach development, school systems, leadership"><img src="img/five-pillars.svg" alt="The five implementation pillars: student education, parent engagement, coach development, school systems, leadership" loading="lazy"></a></div><figcaption><b>The Five Implementation Pillars.</b> Each pillar assigns the work to people the school already employs.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="grid g3">
+    <div class="card"><h3>Skipped first</h3><p>Parent engagement and coach development are the pillars
+      most often omitted &mdash; and their absence is the most common cause of program failure.</p></div>
+    <div class="card"><h3>Highest leverage</h3><p>The CRR coordinator role and the published annual
+      calendar deliver the most implementation value per dollar spent.</p></div>
+    <div class="card"><h3>All five, Year One</h3><p>Stand up every pillar at minimum viable depth rather
+      than perfecting one. Depth follows in Years Two and Three.</p></div>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <div class="eyebrow">Exhibit 4</div>
+  <h2>The student journey</h2>
+  <p class="lead">Readiness is sequenced, not front-loaded: knowledge before assessment, assessment
+    before assets, assets before outreach, outreach before decision.</p>
+<figure><div class="figscroll"><a href="img/student-journey.svg" target="_blank" rel="noopener" aria-label="Open full size: Timeline of the seven levels and thirteen steps from Grade 9 to Grade 12"><img src="img/student-journey.svg" alt="Timeline of the seven levels and thirteen steps from Grade 9 to Grade 12" loading="lazy"></a></div><figcaption><b>The student journey.</b> Seven levels and thirteen steps across Grades 9 through 12, with the two benchmarks marked.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="grid g3">
+    <div class="card"><h3>Grade 9 asks for orientation and habit</h3><p>Open the CRR Dashboard,
+      understand the map, connect academics to aspiration. The landscape comes early &mdash; it is the
+      engagement hook, and it dismantles the &ldquo;Division I or nothing&rdquo; model before it
+      hardens.</p></div>
+    <div class="card"><h3>Grade 10 asks for self-knowledge</h3><p>An identity statement written,
+      strengths inventoried, honest external evaluation sought, fit explored across academic, personal
+      &amp; social, athletic and financial dimensions.</p></div>
+    <div class="card"><h3>Grades 11 and 12 ask for agency, then judgment</h3><p>The student initiates,
+      communicates, visits, and manages a real process &mdash; then evaluates, decides, and transitions.
+      A program that starts in Grade 11 does not merely start late; it demands agency from students never
+      given the runway to build it.</p></div>
+  </div>
+</div></section>
+
+<section id="benchmarks"><div class="wrap">
+  <div class="eyebrow">The benchmarks</div>
+  <h2>Readiness with a deadline</h2>
+  <p class="lead">Recruiting is time-bound: rosters fill, contact windows close, and eligibility deficits
+    become unfixable. A student first declared &ldquo;ready&rdquo; at graduation is ready for a process
+    that has already concluded.</p>
+  <div class="grid g2">
+    <div class="card topbar g"><div class="eyebrow">Benchmark one</div>
+      <h3 style="font-size:1.5rem;margin:8px 0 4px">Recruit Ready</h3>
+      <p style="color:var(--grey);margin-bottom:12px">by the start of Grade 11</p>
+      <p>Levels 1&ndash;4 complete (Steps 1&ndash;8). The student owns the process, understands the
+      collegiate landscape, has written a purpose and an identity statement, meets academic eligibility
+      standards, is genuinely recruitable across the four areas of recruitability, and has built an
+      accurate profile and brand.</p>
+      <p style="margin-top:10px"><b>Certifies that a student is prepared to be recruited</b> &mdash; a
+      status that must precede the recruiting window, not follow it.</p></div>
+    <div class="card topbar"><div class="eyebrow">Benchmark two</div>
+      <h3 style="font-size:1.5rem;margin:8px 0 4px">College Bound Ready</h3>
+      <p style="color:var(--grey);margin-bottom:12px">at graduation</p>
+      <p>Levels 6&ndash;7 complete (Steps 12&ndash;13 and the Three Habits). The student has managed an
+      active process with organization, resilience, and attention to wellness; evaluated opportunities
+      against their stated purpose, including full financial comparison; and completed enrollment,
+      eligibility, and compliance requirements.</p>
+      <p style="margin-top:10px"><b>Awarded whether the decision is a collegiate roster or an informed
+      alternative pathway.</b> The benchmark measures the quality of the preparation and the decision
+      &mdash; not the athletic outcome.</p></div>
+  </div>
+  <div class="box"><h3>Why the start of Grade 11</h3>
+    <p>Placing the benchmark before the most active recruiting year begins leaves two full years in which
+    to act on it, and gives schools an early indicator they can respond to rather than a terminal
+    statistic they can only report. The placement also aligns closely with state CCR benchmarks: Maryland
+    expects students to meet the College &amp; Career Readiness standard by the end of Grade 10 &mdash;
+    effectively the same moment in a student&rsquo;s trajectory.</p>
+    <p><b>These are the headline indicators.</b> Percentage of the cohort certified Recruit Ready
+    entering Grade 11, and percentage of the Grade 12 cohort certified College Bound Ready, are the
+    framework&rsquo;s primary outcome measures &mdash; reported annually, disaggregated, and trended year
+    over year. Every other student-outcome indicator is diagnostic of these two.</p>
+  </div>
+</div></section>
+
+<section id="steps"><div class="wrap">
+  <div class="eyebrow">The learning progression</div>
+  <h2>What students actually do</h2>
+  <p class="lead">Seven levels, thirteen steps, three habits. Each step culminates in observable student
+    action recorded in the CRR Dashboard &mdash; the progression cannot be completed by attendance
+    alone.</p>
+  <div class="levels"><div class="lvl"><div class="cap">Level 1</div><h3>Launch</h3><div class="gr">Grade 9, fall &middot; Universal</div><ol start="1"><li><b>Own the Process.</b> Take full responsibility &mdash; no one will do it for you. The ownership model is introduced here and returns at every level: <b>own</b> the decisions, <b>work</b> the process, <b>navigate</b> with your team. CRR Dashboard opened; Recruiting Readiness Wheel taken as the baseline.</li><li><b>Know the Landscape.</b> College levels, timelines, rules, and roster realities. The engagement hook: college talk begins in Grade 9.</li></ol></div><div class="lvl"><div class="cap">Level 2</div><h3>Discover</h3><div class="gr">Gr 9 spring&ndash;10 fall &middot; Universal</div><ol start="3"><li><b>Define Your Purpose.</b> Strengths inventory, purpose discovery, and a written identity statement &mdash; who I am, what I value, what I stand for.</li><li><b>Commit to the Process.</b> Habits, mindset, and grit; the identity statement translated into written short- and long-term goals across four commitments.</li></ol></div><div class="lvl"><div class="cap">Level 3</div><h3>Pathways</h3><div class="gr">Grade 10 &middot; Universal</div><ol start="5"><li><b>Understand the Power of Academics.</b> Strong academics unlock more opportunity &mdash; eligibility, admissions leverage, merit aid. Includes the eligibility clock: Divisions I and II now run a single five-year period, while the NAIA counts ten semesters of attendance instead.</li><li><b>Find Your Best Fit.</b> Programs judged through four lenses in a deliberate order &mdash; academic, personal &amp; social, athletic, financial &mdash; with honest external evaluation sought.</li></ol></div><div class="lvl"><div class="cap">Level 4</div><h3>Identity &amp; Presence</h3><div class="gr">Gr 10 spring&ndash;summer &middot; Universal core</div><ol start="7"><li><b>Be Recruitable.</b> What coaches look for, across four areas: <i>Academics, Athletics, Physical &amp; Athleticism, and Fit.</i> Includes the eligibility audit and registration.</li><li><b>Build Your Brand.</b> Accurate highlight video, resume, profile, and social presence.</li></ol></div><div class="lvl pursuit"><div class="cap">Level 5</div><h3>Exposure &amp; Engagement</h3><div class="gr">Grade 11 &middot; Pursuit-intensive</div><ol start="9"><li><b>Share Your Story.</b> Consistent, personalized communication with college coaches; every contact logged.</li><li><b>Be Seen.</b> Camps, showcases, and competition selected by target-list alignment, not volume.</li><li><b>Visit Campus.</b> Prepared visits with fit-oriented questions and same-day structured reflection.</li></ol></div><div class="lvl pursuit"><div class="cap">Level 6</div><h3>Align &amp; Commit</h3><div class="gr">Gr 11 spring&ndash;12 &middot; Pursuit-intensive</div><ol start="12"><li><b>Weigh Your Options &amp; Select Best Fit.</b> Compare net cost across athletic, academic and need-based aid; decide with a framework; commit. The level holds one step because the decision deserves the whole level.</li></ol></div><div class="lvl"><div class="cap">Level 7</div><h3>Making the Transition</h3><div class="gr">Gr 12 spring&ndash;summer &middot; Universal</div><ol start="13"><li><b>Prepare for the Transition.</b> Enrollment, eligibility, and financial steps complete; transition seminar and exit reflection.</li></ol></div>
+    <div class="lvl pursuit"><div class="cap">The Three Habits</div><h3>Taught at every level</h3>
+      <div class="gr">Grades 9&ndash;12 &middot; Universal</div>
+      <ul style="margin:0;padding-left:18px;font-size:.88rem;line-height:1.5">
+        <li><b>Be Informed &amp; Organized.</b> Know the rules, track every detail.</li>
+        <li><b>Be Realistic &amp; Resilient.</b> Know your level, bounce back.</li>
+        <li><b>Prioritize Health &amp; Wellness.</b> Body, mind, and identity.</li>
+      </ul>
+      <p style="font-size:.82rem;color:var(--grey);margin-top:10px">Introduced in Step 1, assessed at
+      both benchmarks &mdash; never completed and set aside.</p></div>
+  </div>
+  <div class="grid g3">
+    <div class="card cream"><h3>Levels 1&ndash;4 are universal</h3><p>They build knowledge and
+      self-awareness valuable to every student-athlete regardless of collegiate intent.</p></div>
+    <div class="card cream"><h3>Levels 5&ndash;6 intensify with pursuit</h3><p>While providing a
+      dignified, planful exit for students who conclude the pathway is not theirs.</p></div>
+    <div class="card cream"><h3>Every student completes Level 7</h3><p>A transition plan is owed to the
+      athlete-bound and the alternative-bound alike.</p></div>
+  </div>
+</div></section>
+
+<section id="standards"><div class="wrap">
+  <div class="eyebrow">The CRR Standards</div>
+  <h2>Six standards, written for curriculum maps</h2>
+  <p class="lead">The framework is formalized as six standards with lettered indicators, in the format
+    used by state and district career development standards &mdash; so CRR can be placed into curriculum
+    maps, advisory scopes, and counseling program documents without translation.</p>
+  <div class="grid g2"><div class="std"><div class="hd"><div class="no">1</div><h3>Ownership &amp; Self-Awareness</h3></div><p class="stmt">Students shall acquire and apply self-knowledge and personal responsibility in order to own, direct, and sustain their college recruiting journey.</p><div class="al">Levels 1&ndash;3 &middot; Steps 1, 3&ndash;4, 6 &middot; Motivated, Authentic</div><ul><li><b>A.</b> Apply self-knowledge of athletic ability, academic strengths, interests, values, and character as seen by self and others.</li><li><b>B.</b> Discover a personal purpose and express it in a written identity statement that guides goal-setting.</li><li><b>C.</b> Demonstrate personal responsibility for initiating, executing, and documenting one&rsquo;s own recruiting actions.</li><li><b>D.</b> Build and maintain the habits, mindset, and grit required to sustain a multi-year process.</li><li><b>E.</b> Seek, receive, and act upon honest evaluation from coaches, counselors, and family.</li></ul></div><div class="std"><div class="hd"><div class="no">2</div><h3>Recruiting Landscape Awareness</h3></div><p class="stmt">Students shall understand the collegiate athletic landscape and the rules, timelines, and realities of recruiting, and its relationship to educational achievement.</p><div class="al">Levels 1&ndash;2 &middot; Step 2 &middot; Strategic</div><ul><li><b>A.</b> Analyze and compare the levels of collegiate athletics &mdash; NCAA I, II, III, NAIA, junior college, and club &mdash; and how opportunity and aid differ across them.</li><li><b>B.</b> Understand the recruiting rules, contact periods, and timelines governing one&rsquo;s sport.</li><li><b>C.</b> Understand roster realities and the distribution of opportunity, distinguishing accurate information from common myth.</li><li><b>D.</b> Evaluate camps, showcases, video services, and third-party providers critically as a consumer.</li></ul></div><div class="std"><div class="hd"><div class="no">3</div><h3>Academic Foundation &amp; Eligibility</h3></div><p class="stmt">Students shall connect academic achievement to athletic opportunity, and shall plan, monitor, and maintain academic eligibility across four years.</p><div class="al">Levels 3&ndash;4 &middot; Steps 5, 7 &middot; Strategic</div><ul><li><b>A.</b> Understand the connection between educational achievement and collegiate athletic opportunity, including eligibility, admissions leverage, and merit aid.</li><li><b>B.</b> Prepare a four-year academic plan aligned to graduation requirements and core-course eligibility standards.</li><li><b>C.</b> Monitor GPA, coursework, and testing against eligibility standards at each course-selection and grading window.</li><li><b>D.</b> Complete eligibility registration accurately and on time when pursuing NCAA or NAIA athletics.</li><li><b>E.</b> Acquire the academic knowledge and skills to succeed in collegiate coursework.</li></ul></div><div class="std"><div class="hd"><div class="no">4</div><h3>Fit Exploration &amp; Targeting</h3></div><p class="stmt">Students shall explore, research, and evaluate programs across academic, personal &amp; social, athletic and financial dimensions to develop a realistic, values-aligned target list.</p><div class="al">Levels 3, 4, 6 &middot; Step 6 &amp; the Habit Be Realistic &amp; Resilient &middot; Targeted, Authentic</div><ul><li><b>A.</b> Understand fit as a four-lens construct &mdash; academic, personal &amp; social, athletic, financial &mdash; and apply it in that order as the organizing lens for program evaluation.</li><li><b>B.</b> Conduct thorough research on the requirements, characteristics, and culture of individual programs.</li><li><b>C.</b> Evaluate whether recruiting information is accurate, current, and unbiased.</li><li><b>D.</b> Construct and maintain a researched target list distributed across realistic levels of opportunity.</li><li><b>E.</b> Revise the target list based on evidence and feedback, demonstrating realism and resilience.</li></ul></div><div class="std"><div class="hd"><div class="no">5</div><h3>Self-Presentation &amp; Engagement</h3></div><p class="stmt">Students shall present themselves accurately and communicate professionally in order to initiate, secure, and advance recruiting relationships.</p><div class="al">Levels 4&ndash;5 &middot; Steps 8&ndash;11 &middot; Authentic, Motivated</div><ul><li><b>A.</b> Develop an accurate profile, resume, and highlight video meeting the framework&rsquo;s quality standards.</li><li><b>B.</b> Maintain an appropriate, authentic public and social media presence.</li><li><b>C.</b> Initiate and sustain professional written and verbal communication with college coaches.</li><li><b>D.</b> Select, prepare for, and perform in camps, showcases, and events aligned to the target list.</li><li><b>E.</b> Conduct purposeful campus visits with prepared, fit-oriented questions and structured reflection.</li><li><b>F.</b> Demonstrate positive interpersonal skills and respect for others; character is itself evaluated.</li></ul></div><div class="std"><div class="hd"><div class="no">6</div><h3>Decision-Making, Wellness &amp; Transition</h3></div><p class="stmt">Students shall demonstrate the organization, resilience, and wellbeing to manage an active process, and apply a values-based model to select and transition to their best-fit pathway.</p><div class="al">Levels 6&ndash;7 &middot; Steps 12&ndash;13 and the Three Habits &middot; Resilient, Targeted</div><ul><li><b>A.</b> Use a defined process for making values-based decisions among competing opportunities.</li><li><b>B.</b> Evaluate offers comprehensively, including full financial comparison of aid and total cost of attendance.</li><li><b>C.</b> Maintain organized records of communications, deadlines, events, and contacts.</li><li><b>D.</b> Balance athletic pursuit with health, wellness, academics, and other personal and family roles.</li><li><b>E.</b> Respond to setbacks, non-response, and rejection with resilience and strategic adjustment.</li><li><b>F.</b> Complete enrollment, eligibility, and financial steps and prepare for collegiate life &mdash; or an informed alternative.</li></ul></div></div>
+</div></section>
+
+<section id="resources"><div class="wrap">
+  <div class="eyebrow">Exhibit 5</div>
+  <h2>The resource hierarchy</h2>
+  <p class="lead">How the framework becomes daily practice &mdash; and how evidence returns to improve
+    it. Six layers carry the Thirteen Steps from instruction to evidence.</p>
+<figure><div class="figscroll"><a href="img/resource-hierarchy.svg" target="_blank" rel="noopener" aria-label="Open full size: The six resource layers: lessons, action cards, tool kits, digital tools, the CRR Dashboard, scorecards"><img src="img/resource-hierarchy.svg" alt="The six resource layers: lessons, action cards, tool kits, digital tools, the CRR Dashboard, scorecards" loading="lazy"></a></div><figcaption><b>The resource hierarchy.</b> Each layer hands its result to the next, and the Scorecards hand theirs back to the design.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="box"><h3>The framework specifies the function, not the product</h3>
+    <p>Each step names a tool the student needs &mdash; a fit-scoring tool at Step 6, an outreach
+    composer at Step 9, a same-day campus visit record at Step 11 &mdash; and states what that tool must
+    do and what it must never do. It does not name the software. A school may satisfy any of them with a
+    tool of its own, a module of its readiness platform, or a printed worksheet, and still be delivering
+    CRR in full.</p>
+  </div>
+</div></section>
+
+<section class="partbar" id="implementation"><div class="wrap"><div class="eyebrow">Implementation</div><h2>Capacity first, then breadth</h2><p>Most schools underestimate the structural work of Year One and overestimate the programming. The roadmap builds institutional capacity slightly ahead of program reach, so that each year&rsquo;s delivery rests on systems already standing.</p></div></section>
+<section id="roadmap"><div class="wrap">
+  <div class="eyebrow">Exhibit 6</div>
+  <h2>The four-year implementation roadmap</h2>
+  <p class="lead">A repeating monthly rhythm keeps the system in motion between calendar events: meet,
+    communicate, deliver, record.</p>
+  <div class="grid g4">
+    <div class="card topbar"><h3>Year One &mdash; Foundation</h3><p><i>&ldquo;Do we have the system?&rdquo;</i></p></div>
+    <div class="card topbar"><h3>Year Two &mdash; Expansion</h3><p><i>&ldquo;Is the progression alive?&rdquo;</i></p></div>
+    <div class="card topbar"><h3>Year Three &mdash; Depth</h3><p><i>&ldquo;Is it consistent and measured?&rdquo;</i></p></div>
+    <div class="card topbar g"><h3>Year Four &mdash; Maturity</h3><p><i>&ldquo;Is it self-sustaining?&rdquo;</i></p></div>
+  </div>
+<figure><div class="figscroll"><a href="img/four-year-roadmap.svg" target="_blank" rel="noopener" aria-label="Open full size: Four-year roadmap from foundation through expansion, depth and maturity"><img src="img/four-year-roadmap.svg" alt="Four-year roadmap from foundation through expansion, depth and maturity" loading="lazy"></a></div><figcaption><b>The four-year implementation roadmap.</b> Capacity is built slightly ahead of programme breadth.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="grid g3">
+    <div class="card"><h3>Ride existing structures</h3><p>Eligibility checkpoints attach to course
+      selection and grading windows so they cannot be skipped. Instruction rides advisory periods and
+      team meetings. No role is invented except the coordinator function &mdash; and even that can be an
+      allocation rather than a hire.</p></div>
+    <div class="card"><h3>Every grade, every quarter</h3><p>Visibility, not intensity, builds culture. A
+      ten-to-twenty-minute Action Card delivered in advisory reaches more students than an ambitious
+      program that never finds calendar time.</p></div>
+    <div class="card"><h3>Integration pays back</h3><p>Recruiting programming routes families toward
+      FAFSA completion, admissions guidance, and career pathways they might otherwise disengage from. CRR
+      borrows existing structures and repays them with engagement.</p></div>
+  </div>
+</div></section>
+
+<section id="checkpoints"><div class="wrap">
+  <div class="eyebrow">The delivery model</div>
+  <h2>Eleven checkpoints, four owners, one spreadsheet</h2>
+  <p class="lead">The framework asks a school to do less than it appears. Thirteen lessons any adult can
+    deliver, twenty artifacts verified at eleven moments, and two benchmarks that roll up what has
+    already been collected. Nothing below creates a meeting.</p>
+<figure><div class="figscroll"><a href="img/eleven-checkpoints.svg" target="_blank" rel="noopener" aria-label="Open full size: Grid of the eleven verification checkpoints across Grades 8 to 12 with their named owners"><img src="img/eleven-checkpoints.svg" alt="Grid of the eleven verification checkpoints across Grades 8 to 12 with their named owners" loading="lazy"></a></div><figcaption><b>The eleven checkpoints.</b> Twenty artifacts, verified at eleven moments. One named owner each. Every one rides a meeting that already exists.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="grid g3">
+    <div class="card"><h3>Separate what is taught from what is checked</h3><p>Lessons are delivered by a
+      coach, an advisory teacher, a career advisor, or the student alone with a link &mdash; and nobody
+      signs off on them. Attendance is not evidence of learning, and chasing it is where staff hours
+      disappear.</p></div>
+    <div class="card"><h3>Verification must be documentary</h3><p>Every checkpoint is confirmed by
+      looking at an artifact that either exists or does not. A check that depends on remembering a
+      conversation will not survive a staffing change, a busy season, or a second year.</p></div>
+    <div class="card"><h3>A coordinator is not required in Year One</h3><p>Eleven checkpoints owned by
+      four roles already in the building, plus a roster spreadsheet, will run a first year. The
+      coordinator is named in Year Two, when family programming, coach development and the audit
+      arrive.</p></div>
+  </div>
+</div></section>
+
+<section id="calendar"><div class="wrap">
+  <div class="eyebrow">The annual calendar</div>
+  <h2>What this looks like in September</h2>
+  <p class="lead">The master pattern below is adapted to local sport seasons and counseling calendars.
+    Two disciplines matter more than any single event: eligibility checkpoints ride existing academic
+    windows so they cannot be skipped, and every grade band touches the program every quarter.</p>
+<div class="tablewrap"><table style="min-width:840px"><thead><tr><th></th><th>Grade 9</th><th>Grade 10</th><th>Grade 11</th><th>Grade 12</th></tr></thead><tbody><tr><td><b>Aug&ndash;Sep</b></td><td>Program orientation; CRR Dashboards opened; landscape hook begins <i>(Steps 1&ndash;2)</i></td><td>Power of academics unit; best-fit exploration opens <i>(Steps 5&ndash;6)</i></td><td>Eligibility registration check <i>(Step 7)</i>; outreach planning <i>(Step 9)</i></td><td>Senior status conferences; active communication and visits <i>(Steps 9, 11)</i></td></tr><tr><td><b>Oct&ndash;Nov</b></td><td><b>Recruiting Night</b> (all families); landscape unit <i>(Step 2)</i></td><td>Honest evaluation cycle <i>(Step 6)</i></td><td>Outreach launch <i>(Step 9)</i>; fall visit preparation <i>(Step 11)</i></td><td>Offer evaluation seminars <i>(Step 12)</i>; early decision support</td></tr><tr><td><b>Dec&ndash;Jan</b></td><td>Semester academic check-in</td><td>Fit reflection with ILP update <i>(Step 6)</i></td><td>Mid-year transcripts to programs; CRR Dashboard review <i>(Habit: Be Informed &amp; Organized)</i></td><td>Decision workshops; financial comparison labs <i>(Step 12)</i></td></tr><tr><td><b>Feb&ndash;Mar</b></td><td>Course selection with eligibility lens; Six-Year Plan annual review</td><td>Course selection audit <i>(Step 7 begins)</i>; brand building <i>(Step 8)</i></td><td>Target-list refresh <i>(Steps 6, 12)</i>; spring exposure planning <i>(Step 10)</i></td><td>Commitments finalized; transition planning begins</td></tr><tr><td><b>Apr&ndash;May</b></td><td>Mission and mindset unit: purpose and goals <i>(Steps 3&ndash;4)</i></td><td>Video and profile standards <i>(Step 8)</i></td><td>Junior family conferences; wellness check-in; summer exposure plan</td><td><b>Recruiting Week</b>; transition seminar; exit reflection; celebration</td></tr><tr><td><b>Jun&ndash;Jul</b></td><td>Summer reading: family primer</td><td>Summer development plan in the CRR Dashboard <i>(Step 4 habits)</i></td><td>Campus visits <i>(Step 11)</i>; camp and showcase execution <i>(Step 10)</i></td><td>Enrollment and compliance completion</td></tr></tbody></table></div><div class="scrollhint">Scroll the table sideways to see every column.</div>
+  <div class="grid g3">
+    <div class="card cream"><h3>Monthly</h3><p>The rhythm that keeps the system alive between events:
+      <b>meet</b> (60-minute CRR team), <b>communicate</b> (family newsletter), <b>deliver</b> (scheduled
+      Action Cards), <b>record</b> (School View update).</p></div>
+    <div class="card cream"><h3>Two events</h3><p><b>Recruiting Night</b> anchors the fall and sets the
+      shared mental model. <b>Recruiting Week</b> anchors the spring and sets the culture &mdash; honoring
+      every division, every sport, every informed decision.</p></div>
+    <div class="card cream"><h3>10&ndash;20 minutes</h3><p>The size of an Action Card &mdash; deliberately
+      scaled to advisory periods and team meetings, so instruction rides time the school already
+      owns.</p></div>
+  </div>
+</div></section>
+
+<section id="systems"><div class="wrap">
+  <div class="eyebrow">Exhibit 7</div>
+  <h2>Two systems, two owners, one student</h2>
+  <p class="lead">Schools already run the technology this work requires. The problem is that they run it
+    in two places, and the two places never meet.</p>
+<figure><div class="figscroll"><a href="img/two-systems.svg" target="_blank" rel="noopener" aria-label="Open full size: The academic system and the athletic system side by side with the gap between them"><img src="img/two-systems.svg" alt="The academic system and the athletic system side by side with the gap between them" loading="lazy"></a></div><figcaption><b>Two systems, two owners, one student.</b> Both already exist; neither can see what the other holds.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="grid g3">
+    <div class="card"><h3>This is a systems problem, not a personality problem</h3><p>Counselors and
+      coaches are not failing to communicate out of indifference. They are looking at different
+      dashboards, maintained by different vendors, purchased through different budget lines, and reviewed
+      on different calendars.</p></div>
+    <div class="card"><h3>The gap is where students are lost</h3><p>An athlete can be actively recruited
+      inside the athletic stack while quietly failing core-course requirements tracked in the academic
+      stack. A strong student can commit to a program no one evaluated for academic or financial fit,
+      because the person who could evaluate it never saw the offer.</p></div>
+    <div class="card"><h3>CRR is the connective layer</h3><p>It is not a third platform competing for a
+      budget line. It is a shared framework, a shared vocabulary, and a shared student record that both
+      existing systems can be aligned to &mdash; so that the same student is finally visible to both
+      sides of the building at once.</p></div>
+  </div>
+</div></section>
+
+<section id="platform"><div class="wrap">
+  <div class="eyebrow">Platform integration</div>
+  <h2>Where CRR lives in the systems you already run</h2>
+  <p class="lead">Nearly every district already operates a College &amp; Career Readiness platform.
+    College Recruiting Readiness is not a competing system and should never become a second login. It is
+    content and structure designed to live inside the platform a school has already chosen.</p>
+<div class="tablewrap"><table style="min-width:620px"><thead><tr><th>What your CCR platform already does well</th><th>What College Recruiting Readiness adds</th></tr></thead><tbody><tr><td>Course planning and the individualized learning plan</td><td>Core-course and eligibility standards layered onto the plan students already have</td></tr><tr><td>College search, match, and list-building</td><td>Divisional landscape education and four-lens fit &mdash; academic, personal &amp; social, athletic, financial</td></tr><tr><td>Career and interest assessments</td><td>Athletic self-assessment and the four areas of recruitability</td></tr><tr><td>Task assignment, checklists, and curriculum delivery</td><td>The Thirteen Steps as sequenced, grade-banded Action Cards</td></tr><tr><td>Document and application tracking</td><td>Coach communication logs, profile and video standards, visit reflections</td></tr><tr><td>Counselor dashboards and SIS rostering</td><td>Benchmark certification and recruiting-specific milestone reporting</td></tr></tbody></table></div><div class="scrollhint">Scroll the table sideways to see every column.</div><div class="tablewrap"><table style="min-width:680px"><thead><tr><th></th><th>Four levels of integration</th><th>What it means in practice</th></tr></thead><tbody><tr><td><b>1</b></td><td><b>Host</b></td><td>Deliver Action Cards and Tool Kits through the platform&rsquo;s existing task or lesson feature &mdash; students receive CRR content where they already log in, with no new account.</td></tr><tr><td><b>2</b></td><td><b>Extend</b></td><td>Use the platform&rsquo;s course planner and ILP as the surface for the eligibility audit. Where a state requires an individual academic and career plan &mdash; in Maryland, the Six-Year Plan &mdash; name it explicitly and attach the eligibility lens to that plan&rsquo;s annual review.</td></tr><tr><td><b>3</b></td><td><b>Record</b></td><td>Where the platform supports custom fields, goals, or surveys, <b>the CRR Dashboard lives there</b> rather than in a parallel system &mdash; one student record, in one place.</td></tr><tr><td><b>4</b></td><td><b>Report</b></td><td>Feed the School View from platform exports rather than hand-collected data, so benchmark reporting becomes assembly rather than reconstruction.</td></tr></tbody></table></div><div class="scrollhint">Scroll the table sideways to see every column.</div>
+  <div class="grid g3">
+    <div class="card"><h3>One record, not two</h3><p>Wherever students already log in is where the CRR
+      Dashboard belongs. In states requiring an individual academic and career plan, that answer is
+      concrete: <b>the CRR Dashboard populates the plan</b> rather than duplicating it. A parallel system
+      will be abandoned by spring &mdash; and the data will go with it.</p></div>
+    <div class="card"><h3>Verification can come from outside</h3><p>Standard 3 indicators for eligibility
+      monitoring and registration may be satisfied by an external verification service. Where a district
+      already uses one, those milestones should be accepted as verified &mdash; reducing the adult
+      workload that limits every voluntary program.</p></div>
+    <div class="card cream"><h3>The framework stays platform-neutral</h3><p>Districts change vendors. A
+      framework welded to one platform becomes unadoptable the moment procurement does. CRR specifies
+      <i>what</i> students must learn and demonstrate &mdash; never <i>which</i> software must deliver
+      it. The framework states the function each step&rsquo;s tool must perform; the products that
+      perform it are named in an appendix, never in the standard.</p></div>
+  </div>
+</div></section>
+
+<section id="roles"><div class="wrap">
+  <div class="eyebrow">What this means for your role</div>
+  <h2>Where to start, depending on where you sit</h2>
+  <p class="lead">Adoption looks different from each chair. These are the first moves that matter most in
+    each role.</p>
+  <div class="grid g3">
+    <div class="card topbar"><h3>Superintendents &amp; boards</h3>
+      <p>You own the definitional decision. Nothing else moves until CRR is named as a component of
+      readiness.</p>
+      <ul><li>Name College Recruiting Readiness within the district&rsquo;s CCR definition or portrait of
+      a graduate.</li><li>Assign executive ownership to the leader who owns CCR, with athletics as a
+      named partner.</li><li>Receive annual reporting inside the existing readiness update &mdash; not as
+      a separate item.</li><li>Fund CRR materials and training through the same channels as other
+      readiness programming, signaling parity.</li></ul></div>
+    <div class="card topbar g"><h3>Principals &amp; CCR coordinators</h3>
+      <p>You own institutionalization. The program&rsquo;s survival depends on structure, not
+      enthusiasm.</p>
+      <ul><li>Assign the eleven checkpoints to their named owners before launching any student-facing
+      programming.</li><li>Publish the checkpoint table and annual calendar to all staff before the year
+      begins.</li><li>Defer the coordinator decision to Year Two &mdash; but commit to it explicitly at
+      adoption.</li><li>Complete the baseline audit first &mdash; it is the only measurement you can
+      never recover later.</li></ul></div>
+    <div class="card topbar s"><h3>Counselors &amp; athletic directors</h3>
+      <p>You own delivery. The framework asks for what already sits inside your profession.</p>
+      <ul><li><b>Counselors:</b> attach eligibility checks to course selection; add the CRR Dashboard to
+      ILP reviews.</li><li><b>Athletic directors:</b> require Coach Academy completion; hold guidance
+      consistency as a program expectation.</li><li>Deliver Levels 1&ndash;4 to <i>all</i> athletes
+      &mdash; aspiration data is unreliable in Grade 9.</li><li>Celebrate every division and every
+      informed decision with equal institutional visibility.</li></ul></div>
+  </div>
+  <div class="grid g2">
+    <div class="box" style="margin-top:0"><h3>The scarcest resource</h3><p>In a voluntary setting, adult
+      verification time is the binding constraint. Design milestone checks so they can be answered in
+      under two minutes using binary, checkable conditions &mdash; and gate credentials rather than
+      content, so participation stays open while rigor stays intact.</p></div>
+    <div class="box" style="margin-top:0"><h3>The risk to watch</h3><p>Programs drift toward elite
+      prospects. Audit universal delivery of Levels 1&ndash;4 annually and disaggregate every
+      participation measure from day one. Retrofitted equity analysis arrives too late to change
+      behavior.</p></div>
+  </div>
+</div></section>
+
+<section class="partbar" id="measurement"><div class="wrap"><div class="eyebrow">Measurement</div><h2>Measuring what matters</h2><p>What distinguishes a framework from a program is measurement. The KPI set is balanced across five domains, and every participation measure is disaggregated.</p></div></section>
+<section id="kpis"><div class="wrap">
+<div class="tablewrap"><table style="min-width:620px"><thead><tr><th>Domain</th><th>Starter indicators</th></tr></thead><tbody><tr><td><b>Student outcomes</b></td><td>% with active CRR Dashboards; milestone attainment by level; eligibility registration timeliness; % completing the structured decision process</td></tr><tr><td><b>School outcomes</b></td><td>Annual calendar execution rate; audit score trajectory; % of the Thirteen Steps and Three Habits with documented delivery</td></tr><tr><td><b>Parent engagement</b></td><td>Recruiting Night attendance; Parent Academy participation, disaggregated; family knowledge and confidence scores</td></tr><tr><td><b>Coach participation</b></td><td>Coach Academy completion; delivery of assigned student components; survey scores on guidance consistency</td></tr><tr><td><b>Institutional readiness</b></td><td>Coordinator time-allocation integrity; School View currency; equity participation gap size and trend</td></tr></tbody></table></div><div class="scrollhint">Scroll the table sideways to see every column.</div>
+  <p class="lead">Schools should adopt the starter set in Year One and resist expansion until it is
+    reliably maintained. Five to seven indicators kept current outperform thirty updated sporadically.</p>
+  <div class="grid g2">
+    <div class="card"><h3>Outcome breadth</h3><p>Postsecondary outcomes are reported across the full
+      landscape &mdash; Division III commitments, junior college pathways, and informed non-athletic
+      decisions counted alongside Division I signings. What a school counts is what a school
+      becomes.</p></div>
+    <div class="card"><h3>Equity visibility</h3><p>Every participation and attainment measure is
+      disaggregated by the categories the school already uses. An aggregate improvement that conceals a
+      widening gap is not an improvement.</p></div>
+  </div>
+  <div class="grid g2">
+    <div class="stat"><div class="n navy">&lt; 2 min</div><div class="l">Target time for an adult to
+      verify a milestone, using binary checkable conditions</div></div>
+    <div class="stat"><div class="n navy">Annual</div><div class="l">Cadence of the Recruit Ready Audit,
+      feeding a two-to-three priority improvement plan</div></div>
+  </div>
+</div></section>
+
+<section id="recognition"><div class="wrap">
+  <div class="eyebrow">Exhibit 8</div>
+  <h2>Becoming a Recruit Ready School</h2>
+  <p class="lead">Institutional capability develops in recognizable stages. The recognition tiers make
+    progress visible &mdash; and renewable.</p>
+<figure><div class="figscroll"><a href="img/recruit-ready-school.svg" target="_blank" rel="noopener" aria-label="Open full size: The four recognition tiers from bronze through platinum"><img src="img/recruit-ready-school.svg" alt="The four recognition tiers from bronze through platinum" loading="lazy"></a></div><figcaption><b>Becoming a Recruit Ready School.</b> Emerging &rarr; Developing &rarr; Established &rarr; Model School, assessed by the Recruit Ready Audit.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="grid g4">
+    <div class="card"><h3>Bronze</h3><p>Deliberately attainable in one faithful year: coordinator named,
+      baseline audit complete, calendar executed, Levels 1&ndash;2 delivered.</p></div>
+    <div class="card"><h3>Silver</h3><p>The full progression in delivery, all five pillars active, and
+      the audit-and-improvement cycle completed at least twice.</p></div>
+    <div class="card"><h3>Gold</h3><p>Adds multi-year evidence, met or closing equity targets, and an
+      externally validated audit.</p></div>
+    <div class="card"><h3>Platinum</h3><p>Deliberately rare. Its scarcity protects the meaning of every
+      tier beneath it.</p></div>
+  </div>
+</div></section>
+
+<section id="improvement"><div class="wrap">
+  <div class="eyebrow">Exhibit 9</div>
+  <h2>The continuous improvement cycle</h2>
+  <p class="lead">Recognition and improvement are one process, not two. Every tier renews through the
+    same spring audit that drives the annual plan.</p>
+<figure><div class="figscroll"><a href="img/improvement-cycle.svg" target="_blank" rel="noopener" aria-label="Open full size: The annual audit and improvement cycle"><img src="img/improvement-cycle.svg" alt="The annual audit and improvement cycle" loading="lazy"></a></div><figcaption><b>The continuous improvement cycle.</b> The spring audit drives the annual plan, and the annual plan renews the tier.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="grid g3">
+    <div class="card"><h3>Keep the plan short</h3><p>Two to three improvement priorities, each with an
+      owner, actions, and a metric. Comprehensive wish lists are how initiative fatigue begins.</p></div>
+    <div class="card"><h3>Schools that slip</h3><p>They do not lose standing punitively. They receive a
+      provisional year with targeted support &mdash; because the model exists to build capacity, not to
+      rank schools.</p></div>
+    <div class="card"><h3>Leaders narrate</h3><p>How leadership frames CRR publicly determines whether
+      staff treat it as core or peripheral. Frame it as college-access work.</p></div>
+  </div>
+</div></section>
+
+<section class="partbar" id="horizon"><div class="wrap"><div class="eyebrow">The Horizon</div><h2>The ecosystem: everything connects</h2><p>No component is optional ornamentation, and no component stands alone. A school that adopts the CRR Dashboard without the progression collects data about nothing in particular; a school that teaches the progression without the CRR Dashboard cannot see itself.</p></div></section>
+<section id="ecosystem"><div class="wrap">
+<figure><div class="figscroll"><a href="img/ecosystem.svg" target="_blank" rel="noopener" aria-label="Open full size: The thirteen connected components of the CRS ecosystem arranged in a cycle"><img src="img/ecosystem.svg" alt="The thirteen connected components of the CRS ecosystem arranged in a cycle" loading="lazy"></a></div><figcaption><b>The CRS ecosystem.</b> Thirteen components, one connected system &mdash; design becomes delivery, delivery produces evidence, evidence builds capacity, and capacity refines the design.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+</div></section>
+
+<section id="onepage"><div class="wrap">
+  <div class="eyebrow">The standard</div>
+  <h2>The whole framework, on one page</h2>
+  <p class="lead">Adopting institutions should be able to see the entire system at once: the mission it
+    serves, the model that implements it, the pillars that deliver it, the progression students travel,
+    the benchmarks that certify them, and the standard schools are recognized against. This panel is
+    designed for exactly that &mdash; a single artifact for a board packet, a staff meeting, a family
+    night, or a wall.</p>
+<figure><div class="figscroll"><a href="img/the-standard-one-page.svg" target="_blank" rel="noopener" aria-label="Open full size: One-page summary of the College Recruiting Standard framework"><img src="img/the-standard-one-page.svg" alt="One-page summary of the College Recruiting Standard framework" loading="lazy"></a></div><figcaption><b>The whole framework, on one page.</b> Print it for a board packet, a staff meeting, a family night, or a wall.<span class="fighint">Scroll the exhibit sideways, or tap it to open full size.</span></figcaption></figure>
+  <div class="box"><h3>Adopt the system, not the parts</h3><p>Leaders should evaluate adoption at the
+    system level, sequence it by the four-year roadmap, and resist partial implementations that sever the
+    chain between student action and institutional learning.</p></div>
+</div></section>
+
+<section id="imagine"><div class="wrap">
+  <div class="eyebrow">A vision for the field</div>
+  <h2>Imagine if</h2>
+  <ul class="imagine" style="margin-top:26px;padding-left:20px">
+    <li>Imagine if <b>every freshman student-athlete</b> learned, in their first semester, that recruiting
+      is a knowable process with rules, timelines, and a map &mdash; and opened a four-year record of
+      their own journey.</li>
+    <li>Imagine if <b>every parent</b> understood the full landscape of collegiate opportunity, their
+      proper role in the process, and exactly where to turn with questions &mdash; regardless of income,
+      background, or connections.</li>
+    <li>Imagine if <b>every coach</b> in a school spoke the same accurate language about eligibility,
+      evaluation, and process &mdash; so that no student&rsquo;s guidance depended on which sport they
+      played.</li>
+    <li>Imagine if <b>every counselor</b> understood athletic eligibility as fluently as graduation
+      requirements &mdash; and could see any athlete&rsquo;s recruiting status in two minutes.</li>
+    <li>Imagine if <b>every athletic director</b> had real data on the postsecondary pathways of their
+      student-athletes &mdash; and every principal reported it beside FAFSA completion and career
+      credentials.</li>
+    <li>Imagine if <b>every school</b> delivered a recruiting curriculum as naturally as it delivers
+      college application support &mdash; and could demonstrate, through audit and designation, that it
+      does so well.</li>
+    <li>Imagine if <b>every student-athlete were Recruit Ready before junior year began, and College
+      Bound Ready at graduation</b> &mdash; whether that readiness carried them to a Division I roster, a
+      Division III campus that fits them perfectly, a junior college bridge, or an informed decision to
+      pursue a different path entirely.</li>
+  </ul>
+  <div class="pull">None of these conditions requires new science, new staff categories, or
+    extraordinary funding. Each requires only a definition, a framework, a progression, an implementation
+    system, and the institutional will to treat student-athletes&rsquo; most consequential process as the
+    educational matter it has always been.</div>
+  <p class="lead">School leaders cannot control athletic talent, roster mathematics, or the decisions of
+    college programs. But the knowledge gap is entirely within their control &mdash; and closing
+    knowledge gaps is precisely what schools are for.</p>
+  <div class="box"><p>The students are already in the building. The structures are already on the
+    calendar. <b>The framework is now in your hands.</b></p></div>
+  <div class="cta" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:30px">
+    <a class="btn" href="CRS_02_CRR_Report.pdf">Download the report (PDF)</a>
+  </div>
+</div></section>
+
+
+<section id="sources"><div class="wrap">
+  <div class="eyebrow">Data sources and notes</div>
+  <h2>Where these numbers come from</h2>
+  <p class="lead">Participation counts and probability estimates are updated annually. Schools adopting
+    the framework should verify current figures before local publication.</p>
+<div class="tablewrap"><table style="min-width:720px"><thead><tr><th>Figure used</th><th>Source</th><th>Note</th></tr></thead><tbody><tr><td>8,266,244 participants (2024&ndash;25); +645,000 over three years</td><td>NFHS <i>High School Athletics Participation Survey, 2024&ndash;25</i></td><td>Compiled from 51 member state associations, including the District of Columbia</td></tr><tr><td>~700,000 college student-athletes across NCAA, NAIA, NJCAA and USCAA; 554,298 NCAA; 202,353 Division I</td><td>NCAA, <i>Probability of Competing Beyond High School</i></td><td>NCAA figures from the Sports Sponsorship and Participation Rates Report; NAIA and NJCAA from those associations; club participation not included</td></tr><tr><td>~2% awarded athletics scholarships; nearly $4 billion in athletics aid; most awards partial</td><td>NCAA, <i>Scholarships</i></td><td>Full scholarships cover tuition, fees, room, board, and course-related books; most recipients receive a portion</td></tr><tr><td>400+ Division III institutions; no athletics scholarships</td><td>NCAA Division III membership and scholarship policy</td><td>Division III is the NCAA&rsquo;s largest division by number of member institutions</td></tr><tr><td>~62% of 2022 completers enrolled in college that fall</td><td>National Center for Education Statistics</td><td>Immediate college enrollment rate; 45% four-year, 17% two-year</td></tr></tbody></table></div><div class="scrollhint">Scroll the table sideways to see every column.</div>
+  <div class="box"><h3>Two cautions on common misstatements</h3>
+    <p>First, the frequently repeated claim that &ldquo;less than 1 percent receive a full
+    scholarship&rdquo; should not be used without a primary source; the NCAA documents that most
+    athletics aid is partial but does not publish a national full-scholarship percentage. Second, NCAA
+    materials report the number of athletics-aid recipients inconsistently across pages. This report
+    therefore cites the aid total and the 2 percent figure, which are stated consistently.</p>
+  </div>
+</div></section>
+
+</main>
+
+<footer id="about"><div class="wrap">
+  <div class="grid g2" style="margin-top:0">
+    <div>
+      <h3>About this report</h3>
+      <p>The College Recruiting Standard exists to make college recruiting education
+      <b style="color:#fff">accessible, systematic, and equitable</b> for every student-athlete in
+      America.</p>
+      <p>This report introduces College Recruiting Readiness as a pathway-specific readiness framework
+      operating inside College &amp; Career Readiness. It is accompanied by a full technical white paper
+      containing the six CRR Standards, a grade-band scope and sequence, an implementation calendar, and
+      crosswalks to ESSA, Perkins V, state CCR standards, Conley&rsquo;s Four Keys, and the ASCA Student
+      Standards.</p>
+      <p><a class="btn" href="CRS_02_CRR_Report.pdf">Download the report (PDF)</a></p>
+    </div>
+    <div>
+      <h3>Resources for schools and families</h3>
+      <div class="cite"><b>NCAA Eligibility Center</b> &mdash; core-course requirements, academic
+        certification, and student registration. <a href="https://www.ncaa.org">ncaa.org</a></div>
+      <div class="cite"><b>NAIA Eligibility Center</b> &mdash; registration and eligibility standards for
+        NAIA institutions. <a href="https://www.playnaia.org">playnaia.org</a></div>
+      <div class="cite"><b>National Junior College Athletic Association</b> &mdash; eligibility and
+        opportunity at the two-year level. <a href="https://www.njcaa.org">njcaa.org</a></div>
+      <div class="cite"><b>Federal Student Aid</b> &mdash; the FAFSA and federal aid programs, essential
+        to any honest offer comparison. <a href="https://studentaid.gov">studentaid.gov</a></div>
+      <div class="cite"><b>NFHS</b> &mdash; national participation data and state association directory.
+        <a href="https://www.nfhs.org">nfhs.org</a></div>
+      <div class="cite"><b>Your state athletic association and department of education</b> &mdash;
+        state-specific eligibility rules, which differ from collegiate standards and from one another,
+        and the current college and career readiness standard.</div>
+    </div>
+  </div>
+
+  <div class="citehead">Works cited &mdash; participation &amp; opportunity data</div>
+  <div class="cite">National Federation of State High School Associations. <b>High School Athletics
+    Participation Survey, 2024&ndash;25.</b> NFHS.</div>
+  <div class="cite">National Collegiate Athletic Association. <b>Estimated Probability of Competing in
+    College Athletics.</b> NCAA.</div>
+  <div class="cite">National Collegiate Athletic Association. <b>Scholarships.</b> NCAA.</div>
+  <div class="cite">National Collegiate Athletic Association. <b>Division III Membership and Financial
+    Aid Policy.</b> NCAA.</div>
+  <div class="cite">National Center for Education Statistics. <b>Immediate College Enrollment Rate.</b>
+    U.S. Department of Education.</div>
+
+  <div class="citehead">Federal and state policy</div>
+  <div class="cite">Every Student Succeeds Act, Pub. L. No. 114&ndash;95 (2015).</div>
+  <div class="cite">Strengthening Career and Technical Education for the 21st Century Act (Perkins V),
+    Pub. L. No. 115&ndash;224 (2018).</div>
+  <div class="cite">Blueprint for Maryland&rsquo;s Future. <b>Pillar 3: College and Career Readiness.</b>
+    Maryland State Department of Education.</div>
+  <div class="cite">Md. Code Ann., Educ. &sect; 7&ndash;205.1.</div>
+
+  <div class="citehead">Readiness frameworks and standards</div>
+  <div class="cite">Conley, David T. <b>A Complete Definition of College and Career Readiness.</b>
+    Educational Policy Improvement Center, 2012.</div>
+  <div class="cite">American School Counselor Association. <b>ASCA Student Standards: Mindsets &amp;
+    Behaviors for Student Success</b> (2021 revision). ASCA.</div>
+  <div class="cite">National Career Development Guidelines.</div>
+
+  <div class="citehead">Field precedent &mdash; how a framework becomes a standard</div>
+  <div class="cite">Elias, Maurice J., et al. <b>Promoting Social and Emotional Learning: Guidelines for
+    Educators.</b> ASCD, 1997.</div>
+  <div class="cite">Collaborative for Academic, Social, and Emotional Learning. <b>Safe and Sound: An
+    Educational Leader&rsquo;s Guide to Evidence-Based SEL Programs.</b> CASEL, 2003.</div>
+  <div class="cite">Zins, Joseph E., et al., eds. <b>Building Academic Success on Social and Emotional
+    Learning.</b> Teachers College Press, 2004.</div>
+  <div class="cite">Goleman, Daniel. <b>Emotional Intelligence.</b> Bantam Books, 1995.</div>
+
+  <div class="cite" style="margin-top:22px"><b>A note on citation.</b> Where this report states a figure
+    without attribution in the running text, the source is listed above. Where it states a judgment
+    rather than a fact &mdash; about sequencing, design, or implementation &mdash; that judgment belongs
+    to the College Recruiting Standard and should be evaluated as such.</div>
+
+  <div class="end">
+    <div>&copy; 2026 College Recruiting Standard &middot;
+      <a href="https://collegerecruitingstandard.com">collegerecruitingstandard.com</a></div>
+    <div><a href="#top">Back to top &uarr;</a></div>
+  </div>
+</div></footer>
+
+<script>
+(function(){
+  var t=document.querySelector('.navtoggle'), l=document.querySelector('.navlinks');
+  if(t){t.addEventListener('click',function(){
+    var open=l.classList.toggle('open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });}
+  l&&l.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){l.classList.remove('open');}
+  });
+  var secs=[].slice.call(document.querySelectorAll('section[id]'));
+  var links={};
+  [].forEach.call(document.querySelectorAll('.navlinks a[href^="#"]'),function(a){
+    links[a.getAttribute('href').slice(1)]=a;
+  });
+  function spy(){
+    var y=window.scrollY+120, cur=null;
+    for(var i=0;i<secs.length;i++){ if(secs[i].offsetTop<=y) cur=secs[i].id; }
+    for(var k in links){ links[k].classList.toggle('on', k===cur); }
+  }
+  window.addEventListener('scroll',spy,{passive:true});
+  spy();
+})();
+</script>
+</body>
+</html>
